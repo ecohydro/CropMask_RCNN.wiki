@@ -1,0 +1,5 @@
+Details how to set credentials to work with your storage account
+https://docs.microsoft.com/en-us/azure/storage/common/storage-azure-cli
+
+Covers setting up an ml workspace with python
+https://docs.microsoft.com/en-us/python/api/overview/azure/ml/intro?view=azure-ml-py
