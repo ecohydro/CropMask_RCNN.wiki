@@ -6,3 +6,8 @@ https://docs.microsoft.com/en-us/python/api/overview/azure/ml/intro?view=azure-m
 
 Setting up blobfuse to fake a filesystem on blob storage
 https://blogs.msdn.microsoft.com/uk_faculty_connection/2019/02/20/blobfuse-is-an-open-source-project-developed-to-provide-a-virtual-filesystem-backed-by-the-azure-blob-storage/
+
+Setting up azcopy version 10, more fully featured compared to azcopy installable by apt-get
+
+https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10
+Make sure to supply a tenant id with the `--tenant` flag or else authentication won't work
