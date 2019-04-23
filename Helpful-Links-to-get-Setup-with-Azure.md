@@ -11,3 +11,6 @@ Setting up azcopy version 10, more fully featured compared to azcopy installable
 
 https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10
 Make sure to supply a tenant id with the `--tenant` flag or else authentication won't work
+
+https://azure.microsoft.com/en-us/features/storage-explorer/
+For some reason there is a separate program for managing storage that has features Azure Portal does not have 
